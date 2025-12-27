@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+
+.bg-grid {
+  position: relative;
+  inset: 0;
+  background:
+    linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px);
+  background-size: 40px 40px;
+  animation: moveGrid 10s linear infinite;
+  z-index: 0;
+}
+
+@keyframes moveGrid {
+  from { background-position: 0 0; }
+  to { background-position: 120px 120px; }
+}
+
+
+
+
+
